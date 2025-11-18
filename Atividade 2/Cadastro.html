@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de ONG | Projeto ONGs</title>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>Projeto ONGs</h1>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Página Inicial</a></li> 
+                    <li>
+                        <a href="Projetos.html">Projetos Sociais</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Projetos.html#educacao">Educação</a></li>
+                            <li><a href="Projetos.html#animais">Animais</a></li>
+                            <li><a href="Projetos.html#fome">Combate à Fome</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Cadastro.html">Cadastro</a></li>
+                    <li><a href="index.html#contato-info">Contato</a></li> 
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section hero-secondary" style="background-image: url('img/respingo.jpg');">
+        <div class="container hero-content">
+            <h2>Cadastre Sua Organização</h2>
+            <p class="hero-subtitle">Amplie seu alcance. Junte-se à nossa rede de solidariedade.</p>
+        </div>
+    </section>
+
+    <main>
+        <section id="cadastro-form" class="container form-section">
+            <h2>Dados da ONG</h2>
+            <p>Preencha o formulário abaixo para incluir sua organização na nossa plataforma. Todos os campos são obrigatórios.</p>
+
+            <form action="Sucesso.html" method="GET" class="styled-form">
+                
+                <div class="form-group">
+                    <label for="nome">Nome da ONG</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="area">Área de Atuação Principal</label>
+                    <select id="area" name="area" required>
+                        <option value="">Selecione a Área</option>
+                        <option value="educacao">Educação</option>
+                        <option value="saude">Saúde</option>
+                        <option value="animal">Proteção Animal</option>
+                        <option value="fome">Combate à Fome</option>
+                        <option value="meio-ambiente">Meio Ambiente</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail de Contato</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cnpj">CNPJ (Somente números)</label>
+                    <input type="text" id="cnpj" name="cnpj" pattern="\d{14}" title="Insira 14 dígitos" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="descricao">Breve Descrição (Máx. 500 caracteres)</label>
+                    <textarea id="descricao" name="descricao" rows="5" maxlength="500" required></textarea>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="aceite" name="aceite" required>
+                    <label for="aceite">Declaro que as informações são verdadeiras e aceito os termos de uso.</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Enviar Cadastro</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>
+                Contato: <a href="mailto:contato@projetoongs.org">contato@projetoongs.org</a> | 
+                Telefone: (99) 99999-9999
+            </p>
+            <p>&copy; 2025 Projeto ONGs | Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
